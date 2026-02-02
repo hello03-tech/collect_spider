@@ -1,0 +1,9 @@
+# Put your Douyin cookies here (single line).
+# This file is an example and is safe to commit.
+#
+# Usage (recommended):
+#   export DOUYIN_COOKIES='ttwid=...; ...'
+#   ./run_spider.sh --mode test
+#
+# Or create `douyin_cookies.txt` (NOT committed) with the cookies content.
+
